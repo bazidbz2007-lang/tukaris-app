@@ -1,7 +1,0 @@
-<!doctype html><meta charset="utf-8"><title>helper</title>
-<script>
-(async()=>{const f=new URLSearchParams(location.search).get('f');if(!/^[a-z0-9_.]+$/.test(f||''))return;
-const r=await fetch('v/'+f);const b=await r.blob();
-const msg={tk:1,name:f,file:new File([b],f,{type:b.type||'video/mp4'})};
-(window.parent!==window?window.parent:window.opener).postMessage(msg,'https://www.tiktok.com');})();
-</script>
